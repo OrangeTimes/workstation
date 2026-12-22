@@ -157,7 +157,7 @@
             "cache_duration": "none",
             "display_version": true
           },
-          "template": " <#FFD700><b>⚡</b></><#45F1C2>{{ .Name }} • {{ if .Version }}{{ .Version }}{{ end }}</>",
+          "template": " <#FFD700><b>⚡</b></><#45F1C2>{{ if env \"OMP_KERNEL\" }}{{ env \"OMP_DISTRO\" }} • {{ env \"OMP_KERNEL\" }}{{ else }}{{ .Name }} • {{ if .Version }}{{ .Version }}{{ end }}{{ end }}</>",
           "foreground": "#45F1C2",
           "type": "shell",
           "style": "plain"
