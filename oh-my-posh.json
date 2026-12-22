@@ -166,7 +166,7 @@
           "properties": {
             "cache_duration": "none"
           },
-          "template": " | <#FF69B4><b>{{ .UserName }}</b></> \uf084 <#26C6DA><b>❯</b></><#45F1C2><b>❯</b></>",
+          "template": " | <#FF69B4><b>{{ .UserName }}</b></> \uf0fc <#26C6DA><b>❯</b></><#45F1C2><b>❯</b></>",
           "foreground": "#CD4277",
           "type": "text",
           "style": "plain"
