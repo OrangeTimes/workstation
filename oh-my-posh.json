@@ -21,10 +21,10 @@
             "cache_duration": "none",
             "folder_icon": "\uf115",
             "folder_separator_icon": "\\",
-            "home_icon": "\uf7db",
+            "home_icon": "\uf015",
             "style": "full"
           },
-          "template": " <#000000><b>\uf07b \uf553</b></> <b>{{ .Path }}</b> ",
+          "template": " <#000000><b>\uf07b \uf061</b></> <b>{{ .Path }}</b> ",
           "foreground": "#ffffff",
           "powerline_symbol": "\ue0b0",
           "background": "#DA627D",
@@ -39,7 +39,7 @@
             "fetch_status": false,
             "fetch_upstream_icon": true
           },
-          "template": " <b>➜</b> (<b>{{ .UpstreamIcon }}{{ .HEAD }}</b>{{ if gt .StashCount 0 }} \uf692 <b>{{ .StashCount }}</b>{{ end }}) ",
+          "template": " <b>➜</b> (<b>{{ .UpstreamIcon }}{{ .HEAD }}</b>{{ if gt .StashCount 0 }} \uf187 <b>{{ .StashCount }}</b>{{ end }}) ",
           "foreground": "#ffffff",
           "powerline_symbol": "\ue0b0",
           "background": "#FCA17D",
@@ -62,7 +62,7 @@
             "always_enabled": true,
             "cache_duration": "none"
           },
-          "template": " <b>\ufbab {{ .FormattedMs }}</b> ",
+          "template": " <b>\uf2f2 {{ .FormattedMs }}</b> ",
           "foreground": "#000000",
           "powerline_symbol": "\ue0b0",
           "background": "#83769c",
@@ -166,7 +166,7 @@
           "properties": {
             "cache_duration": "none"
           },
-          "template": " | <#FF69B4><b>{{ .UserName }}</b></> \uf597 <#26C6DA><b>❯</b></><#45F1C2><b>❯</b></>",
+          "template": " | <#FF69B4><b>{{ .UserName }}</b></> \uf084 <#26C6DA><b>❯</b></><#45F1C2><b>❯</b></>",
           "foreground": "#CD4277",
           "type": "text",
           "style": "plain"
